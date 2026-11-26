@@ -36,4 +36,4 @@ Every stroke, point coordinate, pressure value, color, layer, and proportion dra
 /opt/homebrew/bin/godot --path .
 ```
 
-# drawcity
+# drawcity drawcity
